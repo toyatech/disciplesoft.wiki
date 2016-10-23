@@ -2,10 +2,15 @@
 
 
 [Church](#Church)
+
 [Family](#Family)
+
 [Person](#Person)
+
 [Group](#Group)
+
 [Event](#Event)
+
 [Association](#Association)
 
 ## <a name="Church">Church</a>
