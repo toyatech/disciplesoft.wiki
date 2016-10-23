@@ -11,6 +11,7 @@
 ## <a name="Church">Church</a>
 
 | ``` GET /churches ``` |
+| --------------------- |
 
 ## <a name="Family">Family</a>
 ## <a name="Person">Person</a>
