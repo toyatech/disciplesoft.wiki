@@ -9,6 +9,9 @@
 * [Association](#Association)
 
 ## <a name="Church">Church</a>
+
+``` GET /churches ```
+
 ## <a name="Family">Family</a>
 ## <a name="Person">Person</a>
 ## <a name="Group">Group</a>
