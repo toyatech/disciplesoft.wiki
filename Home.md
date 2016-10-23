@@ -1,17 +1,17 @@
 # DiscipleSoft
 
 
-* [Church](#Church)
-* [Family](#Family)
-* [Person](#Person)
-* [Group](#Group)
-* [Event](#Event)
-* [Association](#Association)
+[Church](#Church)
+[Family](#Family)
+[Person](#Person)
+[Group](#Group)
+[Event](#Event)
+[Association](#Association)
 
 ## <a name="Church">Church</a>
 
-| ``` GET /churches ``` |
-| --------------------- |
+| GET /churches |
+| ------------- |
 
 ## <a name="Family">Family</a>
 ## <a name="Person">Person</a>
